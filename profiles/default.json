@@ -1,0 +1,26 @@
+{
+  "name": "Julieta",
+  "interests": [
+    "dataset categories",
+    "refund data",
+    "refund category",
+    "shipping category",
+    "customer-service dataset",
+    "refund examples",
+    "refund intents",
+    "refund policy"
+  ],
+  "preferences": [
+    "show 10 examples",
+    "show 3 examples",
+    "show 1 example"
+  ],
+  "facts": [
+    "discussed refund data before",
+    "explored refund category intents",
+    "explored refund policy",
+    "explored check_refund_policy intent",
+    "explored get_refund intent",
+    "explored track_refund intent"
+  ]
+}
